@@ -1,1 +1,74 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Kuchupuchu ❤️</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;overflow:hidden;font-family:Georgia,'Times New Roman',serif;color:#fff;background:radial-gradient(ellipse at 50% 20%,#382047 0%,#17152f 48%,#090d20 100%);display:flex;align-items:center;justify-content:center}
+.stars,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.75;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.4)}}
+.heart{position:absolute;bottom:-30px;color:#ff8fb7;font-size:18px;animation:float 9s linear infinite;opacity:.65}
+@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.wrap{width:min(92vw,470px);text-align:center;position:relative;z-index:2;padding:22px}
+.tag{letter-spacing:4px;text-transform:uppercase;font:11px Arial;color:#f4b9d0;margin-bottom:22px}
+h1{font-size:clamp(32px,8vw,48px);line-height:1.12;margin:12px 0;color:#ffd9e8;text-shadow:0 0 25px #e879aa}
+.sub{font:14px Arial;letter-spacing:1px;color:#e7c6d7;margin-bottom:28px}
+.envelope{width:210px;height:140px;margin:30px auto 20px;position:relative;cursor:pointer;filter:drop-shadow(0 12px 25px #0008);transition:transform .3s}
+.envelope:hover{transform:translateY(-5px)}
+.env-base{position:absolute;inset:0;background:#d96e98;border-radius:8px;overflow:hidden}
+.env-base:before,.env-base:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid}
+.env-base:before{left:0;border-width:70px 105px 0;border-color:#f3a7c1 transparent transparent;transform:rotate(180deg)}
+.env-base:after{right:0;border-width:70px 105px 0;border-color:#bd527f transparent transparent;transform:rotate(180deg)}
+.flap{position:absolute;top:0;left:0;width:0;height:0;border-left:105px solid transparent;border-right:105px solid transparent;border-top:85px solid #f6b3ca;transform-origin:top;transition:transform .7s;z-index:3}
+.seal{position:absolute;z-index:4;top:55px;left:86px;background:#a82d5d;border:2px solid #ffd7e5;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:18px}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.hint{font:13px Arial;color:#f5c6d8;letter-spacing:1px}
+.letter{display:none;text-align:left;background:linear-gradient(145deg,#fff5f8,#f8dce8);color:#54243b;border:1px solid #f5b5ce;border-radius:18px;padding:24px 22px;box-shadow:0 15px 50px #0007;animation:appear .8s ease}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.opened .letter{display:block}.opened .envelope,.opened .hint{display:none}
+.letter h2{text-align:center;color:#a83265;font-size:25px;margin:0 0 18px}
+.letter p{font-size:16px;line-height:1.65;margin:12px 0}
+.sign{text-align:right;font-style:italic;color:#a83265;font-size:19px;margin-top:20px}
+.footer{font:11px Arial;letter-spacing:2px;color:#d7a5bb;margin-top:20px}
+button{margin-top:15px;border:1px solid #e99ab8;border-radius:30px;background:#9e3c67;color:white;padding:11px 19px;font:13px Arial;cursor:pointer}
+.spark{position:fixed;pointer-events:none;width:5px;height:5px;border-radius:50%;background:#ffd6e7;animation:burst 1.4s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) scale(.1);opacity:0}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div><div class="hearts" id="hearts"></div>
+<main class="wrap" id="main">
+  <div class="tag">A little surprise, made with love</div>
+  <h1>Happy New Year<br>2027 ✨</h1>
+  <div class="sub">For my favourite person — Kuchupuchu ❤️</div>
+  <div class="envelope" id="env" role="button" tabindex="0" aria-label="Open your love letter">
+    <div class="env-base"></div><div class="flap"></div><div class="seal">♥</div>
+  </div>
+  <div class="hint">Tap the little letter, Kuchupuchu 💌</div>
+  <section class="letter">
+    <h2>My Kuchupuchu ❤️</h2>
+    <p>Happy New Year, meri jaan! 🥹❤️</p>
+    <p>Pata hai, ek aur saal khatam ho gaya… aur main bas itna kehna chahti hoon ki meri life mein aapka hona mere liye bahut special hai. Aapke saath chhoti-chhoti baatein, hasi, masti aur kabhi-kabhi nok-jhok — sab kuch mere dil ke bahut kareeb hai.</p>
+    <p>Main nahi jaanti 2027 humare liye kya lekar aayega, lekin meri wish hai ki har situation mein hum ek-dusre ka saath dein, ek-dusre ko samjhein aur aur bhi beautiful memories banayein.</p>
+    <p>Agar kabhi mujhse galti ho jaaye toh pyaar se samjha dijiyega… kyunki main aapse ladna nahi, aapke saath har problem solve karna chahti hoon. 🫶</p>
+    <p>Thank you meri life mein aane ke liye, mujhe smile karwane ke liye aur mera favourite person banne ke liye. Bas aise hi mere saath rehiyega, okay?</p>
+    <p>Iss naye saal mein aapko dher saari khushiyan milein, aapke saare dreams poore hon… aur humara pyaar har din aur strong hota jaaye. ❤️</p>
+    <p><b>One more thing…</b> aap mere liye sirf ek person nahi, meri bahut saari smiles ki wajah hain. I love you so much, Kuchupuchu! 💗</p>
+    <div class="sign">Always yours,<br>Aapki ❤️</div>
+    <div style="text-align:center"><button onclick="celebrate()">Ek baar aur fireworks? ✨</button></div>
+  </section>
+  <div class="footer">NEW YEAR • NEW MEMORIES • SAME US ♡</div>
+</main>
+<script>
+const stars=document.getElementById('stars'), hearts=document.getElementById('hearts');
+for(let i=0;i<85;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';stars.appendChild(s)}
+for(let i=0;i<18;i++){let h=document.createElement('i');h.className='heart';h.textContent=['♥','♡','❤'][i%3];h.style.left=Math.random()*100+'%';h.style.animationDelay=Math.random()*9+'s';h.style.animationDuration=(7+Math.random()*7)+'s';hearts.appendChild(h)}
+function openCard(){document.getElementById('main').classList.add('opened');document.getElementById('env').classList.add('open');celebrate()}
+document.getElementById('env').addEventListener('click',openCard);
+document.getElementById('env').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCard()}});
+function celebrate(){for(let j=0;j<5;j++){setTimeout(()=>{let cx=window.innerWidth*(.2+Math.random()*.6),cy=window.innerHeight*(.2+Math.random()*.45);for(let i=0;i<24;i++){let p=document.createElement('i');p.className='spark';p.style.left=cx+'px';p.style.top=cy+'px';let a=Math.PI*2*i/24,r=60+Math.random()*75;p.style.setProperty('--x',Math.cos(a)*r+'px');p.style.setProperty('--y',Math.sin(a)*r+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),1500)}},j*180)}}
+</script>
+</body>
+</html>
